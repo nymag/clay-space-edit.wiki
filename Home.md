@@ -1,12 +1,17 @@
-> The edit experience which drives conditional server-side rendering in Clay.
+**Clay Space Edit** is a plugin for your Clay site which provides the editing experience around working with components that are conditionally included on a page. There are many times where you might want to only render content to a page based on a timeframe, an author, or any other reason that's specific to your site. When that time comes, **Clay Space Edit** makes organizing the various component easy.
+
+There's some terminology and things you should know before you dive in, so how about you check out the docs first and we'll explain everything you need to know about making Spaces work for you.
 
 
-Things to explain:
-* The different parts (Space, Logic, Filter)
-* The render cycle (server.js `get`, etc)
-* What this component does
-* Terminology (Space, Logic, Edit, etc.)
-* Different interactions (Browse Pane specifically/order of components)
-* How to add it (only in component lists)
-* Contributing
-
+## Resources
+- Introduction
+    - Lifecycle
+    - Terminology
+- API Reference
+    - HTML Classes
+    - Data Attributes
+- Interactions
+    - Browsing A Space
+    - Adding To A Space
+    - Removing From A Space
+- Contributing
