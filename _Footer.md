@@ -1,1 +1,0 @@
-Maintained with <3 @nymag
