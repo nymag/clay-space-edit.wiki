@@ -1,0 +1,1 @@
+Description of what the Browse Pane is and how to customize its readout
