@@ -7,7 +7,7 @@ There're some terminology and things you should know before you dive in, so how 
 - [[ Introduction ]]
     - [[ Terminology ]]
     - [[ Lifecycle ]]
-- API Reference
+- [[ API Reference ]]
     - HTML Classes
     - Data Attributes
 - Interactions
