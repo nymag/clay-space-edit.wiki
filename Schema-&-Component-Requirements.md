@@ -53,6 +53,8 @@ _groups:
 embededComponent: {}
 ```
 
+***
+
 ### Space
 A Space component requires two things:
 
