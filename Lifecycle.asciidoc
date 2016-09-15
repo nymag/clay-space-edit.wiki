@@ -1,0 +1,37 @@
+If you haven't run through the [[ Terminology ]] page yet, make sure you do that. This page builds off those concepts as well as some core concepts in Clay to finalize our understanding of how a Space and Logic work together to make conditional rendering possible.
+
+## Render
+Whenever a component is rendered it has the option of passing through a function in the Component's `server.js` file. At this point, you have the ability to perform tests on the component's data to determine if a component should be displayed. Let's look at an example using a component called `related-stories`
+
+```
+// Related Stories Component
+related-stories
+├── bootstrap.js
+├── client.js
+├── schema.yml
+├── server.js
+├── template.nunjucks
+└── styles.scss
+```
+
+## Sample Server.js File
+
+```javascript
+// Basic server.js file
+var db = require('../../services/db'),
+
+function get(ref, locals) {
+  return db.get(ref)
+    .then(JSON.parse)
+    .then(function (data) {
+      // At this point the `data` object is the data 
+      // specific to the instance of the component
+
+      // TODO: Add in testing logic here!
+      return data;
+    });
+}
+
+module.exports = get;
+
+```
