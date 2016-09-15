@@ -8,7 +8,7 @@ There're some terminology and things you should know before you dive in, so how 
     - [[ Terminology ]]
     - [[ Lifecycle ]]
 - [[ API Reference ]]
-    - Schema Requirements
+    - [[ Schema & Component Requirements ]]
     - HTML Classes
     - Data Attributes
         - Default Icon Set
