@@ -36,4 +36,4 @@ function get(ref, locals) {
 module.exports = get;
 ```
 
-Whenever you return the `data` object, you can return the object un-touched, or you can add new properties to the object. The modified `data` object is what will be what makes up the [[Component List| Component & Component List]] which a [[Filter | Filter]] can use to determine if a component should be displayed. It's this combination of a Component List + Filter + [[ Logic | Logic]] which enables a [[Space|Space]] to perform its magic, and it's this pattern that allows **Clay Space Edit** to provide an editing UI around conditional logic.
+Whenever you return the `data` object, you can return the object un-touched, or you can add new properties to the object. The modified `data` object is what will be what makes up the [[Component List|Component & Component List]] which a [[Filter | Filter]] can use to determine if a component should be displayed. It's this combination of a Component List + Filter + [[ Logic | Logic]] which enables a [[Space|Space]] to perform its magic, and it's this pattern that allows **Clay Space Edit** to provide an editing UI around conditional logic.
