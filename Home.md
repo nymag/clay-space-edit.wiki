@@ -1,10 +1,10 @@
 **Clay Space Edit** is a plugin for your Clay site which provides the editing experience around working with components that are conditionally included on a page. There are many times where you might want to only render content to a page based on a timeframe, an author, or any other reason that's specific to your site. When that time comes, **Clay Space Edit** makes organizing the various component easy.
 
-There's some terminology and things you should know before you dive in, so how about you check out the docs first and we'll explain everything you need to know about making Spaces work for you.
+There're some terminology and things you should know before you dive in, so how about you check out the docs first and we'll explain everything you need to know about making Spaces work for you.
 
 
 ## Resources
-- Introduction
+- [[ Introduction ]]
     - Lifecycle
     - Terminology
 - API Reference
