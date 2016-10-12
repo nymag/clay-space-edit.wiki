@@ -36,4 +36,4 @@ _Even if_ the property you have defined in your schema which controls the displa
 - [Person Icon](https://github.com/nymag/clay-space-edit/blob/master/media/icon-person.svg)
 
 ## Need A New Icon?
-Submit a PR!
+Submit a PR! Add the icon to the `media` directory and then [add it to the template](https://github.com/nymag/clay-space-edit/blob/master/template.nunjucks#L59-L63). Once your icon has been merged and a new release of the Edit component is out your icon will be available to you.
