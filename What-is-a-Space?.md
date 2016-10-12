@@ -4,4 +4,4 @@ Simply put, a Space is an area of a page which allows you to conditionally displ
 - Is the user currently logged in?
 - Is there a certain time frame around which something should be displayed?
 
-All of these are use cases for a Space. Whenever you think to yourself, "I only want to display this content when <<INSERT CONDITION HERE>>" you're thinking with Spaces.
+All of these are use cases for a Space. Whenever you think to yourself, "I only want to display this content when _[INSERT CONDITION HERE]_," you're thinking with Spaces.
