@@ -48,3 +48,7 @@ The corresponding Logic component is below. Things to note:
 </div>
 {% endif %}
 ```
+
+## Summary
+
+The trick in creating your own Space is understanding the relationship between the [[ Lifecycle ]] of a component and templating data so that only the proper data is rendered when in edit mode and when not in edit mode. 
