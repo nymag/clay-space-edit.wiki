@@ -9,8 +9,7 @@ There're some terminology and things you should know before you dive in, so how 
     - [[ Lifecycle ]]
 - [[ API Reference ]]
     - [[ Schema & Component Requirements ]]
-    - HTML Classes
-    - Data Attributes
+    - [[ Data Attributes ]]
         - Default Icon Set
 - Interactions
     - Browsing A Space
