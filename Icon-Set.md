@@ -28,3 +28,9 @@ Below the conditional statement for `data-logic-active`, you can see a condition
 2. The Edit experience looks for any data attributes which end begin with `data-logic-*` and will pull the content of the value of these data attributes into the pane to be displayed to the user.
 
 _Even if_ the property you have defined in your schema which controls the display of a Logic is not called `tags`, the important thing is that the data attribute be `data-logic-tags`. This will tell the Edit experience which icon to grab. 
+
+## Icons Currently Included
+
+- [Time Icon](https://github.com/nymag/clay-space-edit/blob/master/media/icon-time.svg)
+- [Tag Icon](https://github.com/nymag/clay-space-edit/blob/master/media/icon-tag.svg)
+- [Person Icon](https://github.com/nymag/clay-space-edit/blob/master/media/icon-person.svg)
