@@ -10,7 +10,7 @@ There're some terminology and things you should know before you dive in, so how 
 - [[ API Reference ]]
     - [[ Schema & Component Requirements ]]
     - [[ Data Attributes ]]
-        - Default Icon Set
+        - [[Default Icon Set | Icon Set]]
 - Interactions
     - Browsing A Space
     - Adding To A Space
