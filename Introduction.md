@@ -6,4 +6,4 @@ Say you have a component on a page that you only want to display when certain co
 ## The Solution
 While **Clay Space Edit** provides a method for accomplishing this, its real job is to make the editing experience of these conditional components easy. This plugin doesn't tell you _HOW_ to test or _WHAT_ to test, it just sets up the experience around editing your conditions.
 
-Now, let's talk about some [[Terminology]]
+Now, let's talk about some [[Terminology]] or skip to [[Lifecycle]].
