@@ -11,6 +11,7 @@ There're some terminology and things you should know before you dive in, so how 
     - [[ Schema & Component Requirements ]]
     - [[ Data Attributes ]]
         - [[Default Icon Set | Icon Set]]
+- [[ Install ]]
 - Interactions
     - Browsing A Space
     - Adding To A Space
