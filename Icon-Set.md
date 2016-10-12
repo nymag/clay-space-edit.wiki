@@ -34,3 +34,6 @@ _Even if_ the property you have defined in your schema which controls the displa
 - [Time Icon](https://github.com/nymag/clay-space-edit/blob/master/media/icon-time.svg)
 - [Tag Icon](https://github.com/nymag/clay-space-edit/blob/master/media/icon-tag.svg)
 - [Person Icon](https://github.com/nymag/clay-space-edit/blob/master/media/icon-person.svg)
+
+## Need A New Icon?
+Submit a PR!
