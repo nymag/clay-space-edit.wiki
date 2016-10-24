@@ -8,6 +8,7 @@ Like [Kiln](https://github.com/nymag/clay-kiln), Clay Space Edit is a component 
 
 ## Optional Data Attributes
 - `data-logic-active`: used to denote a Logic whose tests have passed. This is optional because the Edit experience will function without it but, on page load, the first active Logic in a component list will be displayed for editing.
+- `data-space-browse-title="<YOUR_TITLE_HERE>"`: used to set the title of the Browse pane so that it can be descriptive for your Space implementation.
 - Any attributes that pull in icons from the [[ Icon Set ]]
 
 
