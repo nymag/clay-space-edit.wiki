@@ -60,15 +60,34 @@ type.
 
 schema.yml:
 
-    _targeting:
-        -
-        property: tag
-        icon: tag
-        -
-        property: title
-        icon: clock
+```yaml
+_targeting:
+    -
+    property: tag
+    icon: tag
+    -
+    property: title
+    icon: clock
+```
 
+The `_targeting` property expects an array of objects with keys `property` and `icon`:
 
+- `property` is the property of the component to use to determine the text to show in the readout. Pro tip: you can construct text based on multiple properties by adding a new property in the `save` function of your `model.js`. For example, to show a range of times, you can compute an additional property like this in your `model.js`:
+
+```js
+'use strict'
+
+const moment = require('moment')
+const DATE_FORMAT = require('../services/date-format')
+module.exports.save = (uri, data, locals) => {
+    data.timeRange = [data.dateFrom, data.dateTo]
+                      .map(str => moment(str).format(DATE_FORMAT))
+                      .join(' – ')
+    return data
+}
+```
+
+- `icon` is the icon to show for the readout. The following icons are available, please open an issue if you would like to add an icon to the icon set: `person`, `tag`, `clock`. The `tag` icon is used in the screenshot above.
 
 
 # The component that will be inside of the logic component
