@@ -1,16 +1,16 @@
 Spaces are dependent on two components and two properties in your schemas.
 
-## Component Dependencies
+## Dependencies
 
 Spaces require:
 - The [`getComponentName`](https://github.com/nymag/nymag-handlebars#getcomponentname--code--tests-) Handlebars Helper from [nymag-handlebars](https://github.com/nymag/nymag-handlebars). The `getComponentName` helper is used in embedding components inside other components.
 - This plugin, [clay-space-edit](https://github.com/nymag/clay-space-edit)
 
 
-## Schema Requirements
+## Schema and Template Requirements
 Requirements for Space and Logic components are as follows:
 
-### Logic 
+### Logic Schema Requirements
 The only requirement for a Logic is that its schema contains a property called `embeddedComponent` which is set to an empty object. Here is an example Logic component which displays its embedded component based on time:
 
 ```yaml
@@ -48,7 +48,37 @@ _groups:
       - endTime
 ```
 
-## Optional Component Schema _targeting for Readouts
+### Logic Template Requirements
+
+A logic must render its embedded component. You specify this in the `template.handlebars` for the logic like this:
+
+```handlebars
+{{> (getComponentName embededComponent.ref) embeddedComponent.data }}
+```
+
+The `template.handlebars` excerpt above uses the `getComponentName` handlebars helper (see "Dependencies" above) to get the name of the component based on the ref (uri for a component) from the `embeddedComponent` property. It then uses `>` (Handlebars [partial](http://handlebarsjs.com/partials.html) syntax) to render the template for the embedded component.
+
+### Space
+A Space component requires two things:
+
+1. A name that begins with `clay-space`. Name the component `clay-space-<SOMETHING DESCRIPTIVE>`
+2. A property called `content` which has the `_componentList` behavior. Instantiates as an empty array.
+3. **Only has one component** in the Component List. This component is assumed to be the corresponding Logic component for the Space and will wrap each component.
+
+An example of a Space schema might look like: 
+
+```yaml
+_description: |
+  My Space!
+
+content:
+  _componentList:
+    min: 1
+    include:
+      - my-logic-component
+```
+
+## Optional Component Schema Property: `_targeting` for Readouts
 
 When adding a component to a space, the panel for
 selecting/editing a component shows **"readouts**", which
@@ -79,6 +109,7 @@ The `_targeting` property expects an array of objects with keys `property` and `
 
 const moment = require('moment')
 const DATE_FORMAT = require('../services/date-format')
+
 module.exports.save = (uri, data, locals) => {
     data.timeRange = [data.dateFrom, data.dateTo]
                       .map(str => moment(str).format(DATE_FORMAT))
@@ -87,31 +118,5 @@ module.exports.save = (uri, data, locals) => {
 }
 ```
 
-- `icon` is the icon to show for the readout. The following icons are available, please open an issue if you would like to add an icon to the icon set: `person`, `tag`, `clock`. The `tag` icon is used in the screenshot above.
+- `icon` is the icon to show for the readout. The following icons are available, please open an issue if you would like to add an icon to the icon set: `person`, `tag`, `clock`. The `tag` and `clock` icons are used in the screenshot above.
 
-
-# The component that will be inside of the logic component
-embeddedComponent: {}
-
-
-***
-
-### Space
-A Space component requires two things:
-
-1. A name that begins with `clay-space`. Name the component `clay-space-<SOMETHING DESCRIPTIVE>`
-2. A property called `content` which has the `_componentList` behavior. Instantiates as an empty array.
-3. **Only has one component** in the Component List. This component is assumed to be the corresponding Logic component for the Space and will wrap each component.
-
-An example of a Space schema might look like: 
-
-```yaml
-_description: |
-  My Space!
-
-content:
-  _componentList:
-    min: 1
-    include:
-      - my-logic-component
-```
