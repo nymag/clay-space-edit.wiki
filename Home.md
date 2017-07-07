@@ -9,8 +9,7 @@ There're some terminology and things you should know before you dive in, so how 
     - [[ Lifecycle ]]
 - [[ API Reference ]]
     - [[ Schema & Component Requirements ]]
-    - [[ Data Attributes ]]
-        - [[Default Icon Set | Icon Set]]
+    - [[Default Icon Set | Icon Set]]
 - [[ Install ]]
 - Interactions
     - Browsing A Space
