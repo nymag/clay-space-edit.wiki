@@ -46,6 +46,7 @@ _groups:
     fields:
       - startTime
       - endTime
+```
 
 ## Optional Component Schema _targeting for Readouts
 
