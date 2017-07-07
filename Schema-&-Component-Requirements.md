@@ -72,7 +72,7 @@ schema.yml:
 
 # The component that will be inside of the logic component
 embeddedComponent: {}
-```
+
 
 ***
 
