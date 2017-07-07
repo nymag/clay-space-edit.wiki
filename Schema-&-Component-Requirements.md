@@ -3,7 +3,7 @@ Spaces are dependent on two components and two properties in your schemas.
 ## Component Dependencies
 
 Spaces require:
-- The [`getComponentName`](https://github.com/nymag/nymag-handlebars#getcomponentname--code--tests-) Handlebars Helper from [nymag-handlebars](https://github.com/nymag/nymag-handlebars). The `getComponentName` helper is used in rendering an array of components. That is, embedding components inside other components.
+- The [`getComponentName`](https://github.com/nymag/nymag-handlebars#getcomponentname--code--tests-) Handlebars Helper from [nymag-handlebars](https://github.com/nymag/nymag-handlebars). The `getComponentName` helper is used in embedding components inside other components.
 - This plugin, [clay-space-edit](https://github.com/nymag/clay-space-edit)
 
 
@@ -46,6 +46,29 @@ _groups:
     fields:
       - startTime
       - endTime
+
+## Optional Component Schema _targeting for Readouts
+
+When adding a component to a space, the panel for
+selecting/editing a component shows **"readouts**", which
+are labels and icons that help to distinguish between
+component instances that are of the same component
+type.
+
+![screen shot 2017-05-31 at 4 48 02 pm](https://cloud.githubusercontent.com/assets/4691093/26653766/3385ef6a-4622-11e7-8c5f-602504fc62e7.jpg)
+
+schema.yml:
+
+    _targeting:
+        -
+        property: tag
+        icon: tag
+        -
+        property: title
+        icon: clock
+
+
+
 
 # The component that will be inside of the logic component
 embeddedComponent: {}
