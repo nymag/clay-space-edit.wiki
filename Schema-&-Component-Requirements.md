@@ -3,17 +3,15 @@ Spaces are dependent on two components and two properties in your schemas.
 ## Component Dependencies
 
 Spaces require:
-- Component List (LINK ONCE ON NPM)
-- The Component Component (LINK ONCE ON NPM)
-
-The Component List component allows you to [[render out an array of components|Component & Component List]]. The ✨  Component Component ✨  allows you to embed a component inside another component by passing it a reference to the desired component. 
+- The [`getComponentName`](https://github.com/nymag/nymag-handlebars#getcomponentname--code--tests-) Handlebars Helper from [nymag-handlebars](https://github.com/nymag/nymag-handlebars). The `getComponentName` helper is used in rendering an array of components. That is, embedding components inside other components.
+- This plugin, [clay-space-edit](https://github.com/nymag/clay-space-edit)
 
 
 ## Schema Requirements
 Requirements for Space and Logic components are as follows:
 
 ### Logic 
-The only requirement for a Logic is that its schema contains a property called `embededComponent` which is set to an empty object. Here is an example Logic component which displays its embedded component based on time:
+The only requirement for a Logic is that its schema contains a property called `embeddedComponent` which is set to an empty object. Here is an example Logic component which displays its embedded component based on time:
 
 ```yaml
 _description: |
@@ -50,7 +48,7 @@ _groups:
       - endTime
 
 # The component that will be inside of the logic component
-embededComponent: {}
+embeddedComponent: {}
 ```
 
 ***
